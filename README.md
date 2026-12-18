@@ -32,7 +32,7 @@ I build end-to-end AI applications—from calibrated computer vision models with
 
 | Project | Domain | Highlights | Stack |
 |---|---|---|---|
-| [**SolarShield**](https://github.com/obadakhamayseh/SolarShield) | Computer Vision · Energy | AI-powered PV solar panel inspection platform using a calibrated soft-voting ensemble (`EfficientNet-B0`, `DenseNet121`, `MobileNetV3-Large`), HiResCAM explainability & uncertainty safety gates | PyTorch, FastAPI, PostgreSQL, React, Docker |
+| [**SolarShield**](https://github.com/obadakhamayseh/SolarShield) | Computer Vision · Energy | Dual-modality PV solar inspection platform combining **Thermal** (`EfficientNet-B0`, `DenseNet121`, `MobileNetV3-Large` + HiResCAM) and **EL Cell** (`Swin-T`, `DINOv3-small` + Grad-CAM++) calibrated ensembles with safety gates | PyTorch, FastAPI, PostgreSQL, React, Docker |
 | [**mayar-legal-graph**](https://github.com/obadakhamayseh/mayar-legal-graph) | Legal AI · Knowledge Graph | Arabic-first (`RTL`) Jordanian legislative relationship explorer and RAG assistant for legal research & contract clause review | Python, FastAPI, Knowledge Graph, RAG, React |
 | [**personal-email-os**](https://github.com/obadakhamayseh/personal-email-os) | Agentic AI · Semantic RAG | Self-hosted Gmail AI OS featuring 3D hybrid classification, `pgvector` semantic RAG, bulk cleanup engine & Telegram command center | Python, PostgreSQL + pgvector, Next.js, Docker, Telegram |
 | [**neurovision-ai**](https://github.com/obadakhamayseh/neurovision-ai) | Medical AI · Vision | 3-tier clinical decision-support system for brain tumor MRI classification with Grad-CAM visual explainability | PyTorch, Grad-CAM, FastAPI, React, TypeScript |
