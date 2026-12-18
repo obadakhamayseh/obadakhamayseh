@@ -53,6 +53,7 @@ A suite of production web apps and bots built for Mutah University students:
 
 | Project | Description | Links & Stack |
 |---|---|---|
+| [**ITZone-Mutah**](https://github.com/obadakhamayseh/ITZone-Mutah) | Full-stack e-learning & exam platform for Mutah University IT students with AI essay grading, SSE updates & 2FA security | React, TypeScript, Express, PostgreSQL, Drizzle |
 | [**mutah-sis-portal**](https://github.com/obadakhamayseh/mutah-sis-portal) | Modern zero-retention Student Information System portal with `iron-session` AES-256 encrypted sessions | [Live Demo](https://student-information-system-iota.vercel.app) · Next.js, TypeScript, Vercel |
 | [**mutah-lms-monitor**](https://github.com/obadakhamayseh/mutah-lms-monitor) | Moodle LMS academic assistant with Telegram bot, Mini App / PWA, iCal calendar sync & Web Push alerts | Python, FastAPI, Telegram Bot, PWA |
 | [**mutah-course-seat-bot**](https://github.com/obadakhamayseh/mutah-course-seat-bot) | Real-time Telegram bot monitoring available course seats on Mutah University registration portal | Python, WebForms Scraping, Docker, Telegram |
